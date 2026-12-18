@@ -1,7 +1,6 @@
 # Autoregressive Text Generation Using GPT-2
 # Generate a sequence of tokens using the pretrained GPT-2 language model.
  
- 
 import torch
 from transformers import GPT2Tokenizer, GPT2LMHeadModel
  
